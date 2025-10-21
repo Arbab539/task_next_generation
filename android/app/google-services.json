@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "61487905969",
+    "project_id": "unitited-75e82",
+    "storage_bucket": "unitited-75e82.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:61487905969:android:86d8a1679519cd6ca37690",
+        "android_client_info": {
+          "package_name": "com.example.untitled"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDvOuVoiMV6LlK9-OL_kvPJW9VYKAN2dCA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
